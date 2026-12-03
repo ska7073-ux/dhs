@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "Assignment 3: Mapping Catholic Education in California, 1921"
-date: 2026-12-04
+date: 2026-12-03
 ---
 
 ## Introduction
