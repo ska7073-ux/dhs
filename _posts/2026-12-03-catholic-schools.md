@@ -20,7 +20,7 @@ As much as I would have liked to explore the entire country, I decided to be sli
 
 However, selecting the California section did not necessarily mean that I was working exclusively with California. On page 48, I came across St. Mary's Academy in Reno, Nevada, listed under the Diocese of Sacramento. Considering that Nevada had been a state since 1864, I was curious about why it appeared under California. After some further research, I discovered that Nevada was the last of the then 48 states to have its own Catholic diocese, with the Diocese of Reno only being established in 1931. Until then, Nevada fell under the religious jurisdiction of dioceses based in California and Utah.
 
-<img src="{{ site.baseurl }}/assets/Directory_page48.png" width="80%" alt="Page 48 of the 1921 directory">
+<img src="{{ site.baseurl }}/assets/images/Directory_page48.png" width="80%" alt="Page 48 of the 1921 directory">
 
 Figure 1. St. Mary's Academy in Reno, Nevada, listed under the Diocese of Sacramento (p. 48).
 
@@ -82,7 +82,7 @@ One of the challenges of this process was that I was essentially asking a modern
 
 I decided to keep the remaining 58 records in my dataset despite being unable to map them. The fact that a modern geocoding tool could not locate an institution does not mean that it did not exist. Removing these records would have made my dataset more convenient to work with, but less representative of the original directory.
 
-[Download the complete dataset (CSV)]({{ site.baseurl }}/assets/Maps/catholic_schools_cleaned%202.csv)
+[Download the complete dataset (CSV)]({{ site.baseurl }}/assets/Maps/catholic_schools_cleaned.csv)
 
 ## Interactive Map
 
@@ -99,7 +99,7 @@ I decided to keep the remaining 58 records in my dataset despite being unable to
 ## Gender and the Geography of Catholic Education
 
 <iframe
-  src="{{ site.baseurl }}/assets/Maps/gender_comparison_final.html"
+  src="{{ site.baseurl }}/assets/Maps/gender_comparison_1921.html"
   width="100%"
   height="650"
   title="Female and Male Catholic Education in California, 1921">
