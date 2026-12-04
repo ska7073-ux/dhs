@@ -20,7 +20,7 @@ As much as I would have liked to explore the entire country, I decided to be sli
 
 However, selecting the California section did not necessarily mean that I was working exclusively with California. On page 48, I came across St. Mary's Academy in Reno, Nevada, listed under the Diocese of Sacramento. Considering that Nevada had been a state since 1864, I was curious about why it appeared under California. After some further research, I discovered that Nevada was the last of the then 48 states to have its own Catholic diocese, with the Diocese of Reno only being established in 1931. Until then, Nevada fell under the religious jurisdiction of dioceses based in California and Utah.
 
-<img src="{{ site.baseurl }}/assets/images/Directory_page48.png" width="80%" alt="Page 48 of the 1921 directory">
+<img src="{{ site.baseurl }}/assets/images/DIrectory_page48.png" width="80%" alt="Page 48 of the 1921 directory">
 
 Figure 1. St. Mary's Academy in Reno, Nevada, listed under the Diocese of Sacramento (p. 48).
 
