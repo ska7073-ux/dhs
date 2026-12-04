@@ -1,0 +1,217 @@
+Name,Type,Street Address,City,Diocese,Students,Gender,Page,Geocoding Address,Location Precision,Enrollment Status,Cleaning Notes
+University of Santa Clara,University,,Santa Clara,Archdiocese of San Francisco,185,Men,26,"Santa Clara, California, USA",City only,Reported,Street address not reported
+St. Patrick's Seminary,Seminary,,Menlo Park,Archdiocese of San Francisco,75,,26,"Menlo Park, California, USA",City only,Reported,Street address not reported; Gender not reported
+St. Patrick's Seminary,Preparatory Seminary,,Menlo Park,Archdiocese of San Francisco,141,,26,"Menlo Park, California, USA",City only,Reported,Separate division of St. Patrick’s Seminary; Street address not reported; Gender not reported
+Dominican College,College,,San Rafael,Archdiocese of San Francisco,331,Women,26,"San Rafael, California, USA",City only,Reported,Street address not reported
+College of the Holy Names,College,2054 Webster St.,Oakland,Archdiocese of San Francisco,39,Women,26,"2054 Webster Street, Oakland, California, USA",Street address,Reported,
+St. Ignatius' High School and College,College,2211 Hayes St.,San Francisco,Archdiocese of San Francisco,151,Men,27,"2211 Hayes Street, San Francisco, California, USA",Street address,Reported,
+St. Mary's College,College,,Oakland,Archdiocese of San Francisco,138,Men,27,"Oakland, California, USA",City only,Reported,Street address not reported
+College of Notre Dame,College,,San Jose,Archdiocese of San Francisco,23,Women,27,"San Jose, California, USA",City only,Reported,Street address not reported
+Academy of the Sacred Heart,College,2700 Jackson St.,San Francisco,Archdiocese of San Francisco,4,Women,27,"2700 Jackson Street, San Francisco, California, USA",Street address,Reported,
+Convent of the Sacred Heart,Junior College,,Menlo Park,Archdiocese of San Francisco,12,Women,27,"Menlo Park, California, USA",City only,Reported,Street address not reported
+College of the Holy Names High School,High School,2054 Webster St.,Oakland,Archdiocese of San Francisco,123,Girls,27,"2054 Webster Street, Oakland, California, USA",Street address,Reported,
+St. Ignatius' High School,High School,2211 Hayes St.,San Francisco,Archdiocese of San Francisco,200,Boys,27,"2211 Hayes Street, San Francisco, California, USA",Street address,Reported,
+St. Joseph's Academy,High School,Peralta Park,Berkeley,Archdiocese of San Francisco,19,Boys,27,"Peralta Park, Berkeley, California, USA",Locality,Reported,
+St. Joseph's Academy,Elementary School,Peralta Park,Berkeley,Archdiocese of San Francisco,161,Boys,27,"Peralta Park, Berkeley, California, USA",Locality,Reported,
+St. Mary's College High School,High School,,Oakland,Archdiocese of San Francisco,338,Boys,28,"Oakland, California, USA",City only,Reported,Printed total 338; breakdown sums to 337; Street address not reported
+Notre Dame Academy,High School,,Alameda,Archdiocese of San Francisco,30,Girls,28,"Alameda, California, USA",City only,Reported,Street address not reported
+College of Notre Dame School,High School,Dolores and 16th St.,San Francisco,Archdiocese of San Francisco,160,Girls,28,"Dolores and 16th Street, San Francisco, California, USA",Intersection / vicinity,Reported,
+College of Notre Dame School,Elementary School,Dolores and 16th St.,San Francisco,Archdiocese of San Francisco,537,Girls,28,"Dolores and 16th Street, San Francisco, California, USA",Intersection / vicinity,Reported,
+College of Notre Dame High School,High School,,San Jose,Archdiocese of San Francisco,220,Girls,28,"San Jose, California, USA",City only,Reported,Street address not reported
+Presentation High School,High School,281 Masonic Ave.,San Francisco,Archdiocese of San Francisco,80,Girls,28,"281 Masonic Avenue, San Francisco, California, USA",Street address,Reported,
+Sacred Heart College,High School,Ellis and Franklin Sts.,San Francisco,Archdiocese of San Francisco,400,Boys,28,"Ellis and Franklin Streets, San Francisco, California, USA",Intersection / vicinity,Reported,
+Academy of the Sacred Heart,High School,,San Francisco,Archdiocese of San Francisco,45,Girls,28,"San Francisco, California, USA",City only,Reported,Street address not reported
+Convent of the Sacred Heart,High School,,Menlo Park,Archdiocese of San Francisco,45,Girls,28,"Menlo Park, California, USA",City only,Reported,Street address not reported
+University of Santa Clara High School,High School,,Santa Clara,Archdiocese of San Francisco,235,Boys,28,"Santa Clara, California, USA",City only,Reported,Street address not reported
+Franciscan Monastery,Religious Seminary,Fruitvale Station,Oakland,Archdiocese of San Francisco,10,,28,"Fruitvale Station, Oakland, California, USA",Locality,Reported,Student figure should be checked against scan; Gender not reported
+Sacred Heart Novitiate,Religious Novitiate,,Los Gatos,Archdiocese of San Francisco,56,,29,"Los Gatos, California, USA",City only,Reported,Street address not reported; Gender not reported
+De La Salle Institute,Normal Training School,,Martinez,Archdiocese of San Francisco,,,29,"Martinez, California, USA",City only,Missing,Enrollment not reported; Street address not reported; Gender not reported
+Dominican Convent,Religious Novitiate,,San Rafael,Archdiocese of San Francisco,18,,29,"San Rafael, California, USA",City only,Estimated,Enrollment estimated in source; Street address not reported; Gender not reported
+Convent of the Holy Names,Religious Novitiate,2054 Webster St.,Oakland,Archdiocese of San Francisco,9,,29,"2054 Webster Street, Oakland, California, USA",Street address,Reported,Gender not reported
+St. Mary's Hospital,Religious Novitiate,2200 Hayes St.,San Francisco,Archdiocese of San Francisco,15,,29,"2200 Hayes Street, San Francisco, California, USA",Street address,Reported,Gender not reported
+Convent of Notre Dame,Religious Novitiate,,San Jose,Archdiocese of San Francisco,12,,29,"San Jose, California, USA",City only,Reported,Street address not reported; Gender not reported
+Novitiate of Sisters of St. Dominic,Religious Novitiate,,Mission San Jose,Archdiocese of San Francisco,12,,29,"Mission San Jose, California, USA",City only,Estimated,Enrollment estimated in source; Street address not reported; Gender not reported
+Novitiate of Sisters of Mercy,Religious Novitiate,1840 34th Ave.,Oakland,Archdiocese of San Francisco,11,,29,"1840 34th Avenue, Oakland, California, USA",Street address,Estimated,Enrollment estimated in source; Gender not reported
+Presentation Convent,Religious Novitiate,281 Masonic Ave.,San Francisco,Archdiocese of San Francisco,27,,29,"281 Masonic Avenue, San Francisco, California, USA",Street address,Reported,Gender not reported
+Ursuline College,Religious Novitiate,,Santa Rosa,Archdiocese of San Francisco,3,,29,"Santa Rosa, California, USA",City only,Reported,Street address not reported; Gender not reported
+St. Agnes' Academy,Elementary School,755 Ashbury St.,San Francisco,Archdiocese of San Francisco,456,Mixed,29,"755 Ashbury Street, San Francisco, California, USA",Street address,Reported,
+St. Agnes' Academy,Parochial High School,755 Ashbury St.,San Francisco,Archdiocese of San Francisco,32,Girls,29,"755 Ashbury Street, San Francisco, California, USA",Street address,Reported,
+St. Anne's School,Elementary School,14th Ave. and Irving St.,San Francisco,Archdiocese of San Francisco,263,Mixed,29,"14th Avenue and Irving Street, San Francisco, California, USA",Intersection / vicinity,Reported,
+St. Anthony's School,Elementary School,Army and Folsom Sts.,San Francisco,Archdiocese of San Francisco,288,Mixed,30,"Army and Folsom Streets, San Francisco, California, USA",Intersection / vicinity,Reported,
+St. Boniface's School,Elementary School,133 Golden Gate Ave.,San Francisco,Archdiocese of San Francisco,135,Mixed,30,"133 Golden Gate Avenue, San Francisco, California, USA",Street address,Reported,
+St. Brigid's School,Elementary School,1642 Broadway St.,San Francisco,Archdiocese of San Francisco,486,Mixed,30,"1642 Broadway Street, San Francisco, California, USA",Street address,Reported,
+St. Brigid's School,Parochial High School,1642 Broadway St.,San Francisco,Archdiocese of San Francisco,59,Girls,30,"1642 Broadway Street, San Francisco, California, USA",Street address,Reported,
+St. Charles' School,Elementary School,18th and Shotwell Sts.,San Francisco,Archdiocese of San Francisco,473,Mixed,30,"18th and Shotwell Streets, San Francisco, California, USA",Intersection / vicinity,Reported,
+St. Charles' School,Parochial High School,18th and Shotwell Sts.,San Francisco,Archdiocese of San Francisco,31,Mixed,30,"18th and Shotwell Streets, San Francisco, California, USA",Intersection / vicinity,Reported,
+Immaculate Conception Academy,Elementary School,1212 Guerrero St.,San Francisco,Archdiocese of San Francisco,391,Mixed,30,"1212 Guerrero Street, San Francisco, California, USA",Street address,Reported,
+Immaculate Conception Academy,Parochial High School,1212 Guerrero St.,San Francisco,Archdiocese of San Francisco,94,Girls,30,"1212 Guerrero Street, San Francisco, California, USA",Street address,Reported,
+St. James' School,Elementary School,Fair Oaks and 23rd St.,San Francisco,Archdiocese of San Francisco,301,Boys,30,"Fair Oaks and 23rd Street, San Francisco, California, USA",Intersection / vicinity,Reported,
+St. James' School,Parochial High School,Fair Oaks and 23rd St.,San Francisco,Archdiocese of San Francisco,20,Boys,30,"Fair Oaks and 23rd Street, San Francisco, California, USA",Intersection / vicinity,Reported,
+St. John's School,Elementary School,9 Marsilly St.,San Francisco,Archdiocese of San Francisco,406,Mixed,30,"9 Marsilly Street, San Francisco, California, USA",Street address,Reported,
+St. John's School,Parochial High School,9 Marsilly St.,San Francisco,Archdiocese of San Francisco,20,Mixed,30,"9 Marsilly Street, San Francisco, California, USA",Street address,Reported,
+St. Joseph's Boys' School,Elementary School,250 10th St.,San Francisco,Archdiocese of San Francisco,167,Boys,30,"250 10th Street, San Francisco, California, USA",Street address,Reported,Gender inferred from school name
+St. Joseph's Boys' School,Parochial High School,250 10th St.,San Francisco,Archdiocese of San Francisco,13,Boys,30,"250 10th Street, San Francisco, California, USA",Street address,Reported,Gender inferred from school name
+St. Joseph's Girls' School,Elementary School,220 10th St.,San Francisco,Archdiocese of San Francisco,175,Girls,30,"220 10th Street, San Francisco, California, USA",Street address,Reported,Gender inferred from school name
+St. Joseph's Girls' School,Parochial High School,220 10th St.,San Francisco,Archdiocese of San Francisco,29,Girls,30,"220 10th Street, San Francisco, California, USA",Street address,Reported,Gender inferred from school name
+Mission Dolores' Boys' School,Elementary School,16th and Church Sts.,San Francisco,Archdiocese of San Francisco,363,Boys,30,"16th and Church Streets, San Francisco, California, USA",Intersection / vicinity,Reported,
+St. Monica's School,Elementary School,5920 Geary,San Francisco,Archdiocese of San Francisco,203,Mixed,30,"5920 Geary, San Francisco, California, USA",Street address,Reported,
+St. Paul's School,Elementary School,29th and Church Sts.,San Francisco,Archdiocese of San Francisco,1163,Mixed,31,"29th and Church Streets, San Francisco, California, USA",Intersection / vicinity,Reported,
+St. Paul's School,Parochial High School,29th and Church Sts.,San Francisco,Archdiocese of San Francisco,86,Girls,31,"29th and Church Streets, San Francisco, California, USA",Intersection / vicinity,Reported,
+St. Peter's Boys' School,Elementary School,Alabama and 24th Sts.,San Francisco,Archdiocese of San Francisco,414,Boys,31,"Alabama and 24th Streets, San Francisco, California, USA",Intersection / vicinity,Reported,Gender inferred from school name
+St. Peter's Boys' School,Parochial High School,Alabama and 24th Sts.,San Francisco,Archdiocese of San Francisco,23,Boys,31,"Alabama and 24th Streets, San Francisco, California, USA",Intersection / vicinity,Reported,Gender inferred from school name
+St. Peter's Girls' School,Elementary School,1245 Alabama St.,San Francisco,Archdiocese of San Francisco,540,Girls,31,"1245 Alabama Street, San Francisco, California, USA",Street address,Reported,Gender inferred from school name
+St. Peter's Girls' School,Parochial High School,1245 Alabama St.,San Francisco,Archdiocese of San Francisco,86,Girls,31,"1245 Alabama Street, San Francisco, California, USA",Street address,Reported,Gender inferred from school name
+Presentation School,Elementary School,1404 Mason St.,San Francisco,Archdiocese of San Francisco,347,Mixed,31,"1404 Mason Street, San Francisco, California, USA",Street address,Reported,
+Presentation School,Parochial High School,1404 Mason St.,San Francisco,Archdiocese of San Francisco,26,Girls,31,"1404 Mason Street, San Francisco, California, USA",Street address,Reported,
+St. Rose's Academy,Elementary School,2475 Pine St.,San Francisco,Archdiocese of San Francisco,344,Mixed,31,"2475 Pine Street, San Francisco, California, USA",Street address,Reported,
+St. Rose's Academy,Parochial High School,2475 Pine St.,San Francisco,Archdiocese of San Francisco,90,Girls,31,"2475 Pine Street, San Francisco, California, USA",Street address,Reported,
+Sacred Heart School,Elementary School,735 Fell St.,San Francisco,Archdiocese of San Francisco,448,Mixed,31,"735 Fell Street, San Francisco, California, USA",Street address,Reported,
+Star of the Sea School,Elementary School,9th Ave. and Geary St.,San Francisco,Archdiocese of San Francisco,567,Mixed,31,"9th Avenue and Geary Street, San Francisco, California, USA",Intersection / vicinity,Reported,
+Star of the Sea School,Parochial High School,9th Ave. and Geary St.,San Francisco,Archdiocese of San Francisco,108,Mixed,31,"9th Avenue and Geary Street, San Francisco, California, USA",Intersection / vicinity,Reported,
+St. Teresa's School,Elementary School,401 Pennsylvania St.,San Francisco,Archdiocese of San Francisco,374,Mixed,31,"401 Pennsylvania Street, San Francisco, California, USA",Street address,Reported,
+St. Vincent's School,Elementary School,5th and Clementina Sts.,San Francisco,Archdiocese of San Francisco,291,Mixed,31,"5th and Clementina Streets, San Francisco, California, USA",Intersection / vicinity,Reported,
+St. Vincent's School,Parochial High School,5th and Clementina Sts.,San Francisco,Archdiocese of San Francisco,51,Girls,31,"5th and Clementina Streets, San Francisco, California, USA",Intersection / vicinity,Reported,
+St. Augustine's School,Elementary School,6414 Dana,Oakland,Archdiocese of San Francisco,170,Mixed,32,"6414 Dana, Oakland, California, USA",Street address,Reported,
+St. Elizabeth's School,Elementary School,1532 34th Ave.,Oakland,Archdiocese of San Francisco,319,Mixed,32,"1532 34th Avenue, Oakland, California, USA",Street address,Reported,
+St. Francis de Sales' School,Elementary School,Grove and Jones St.,Oakland,Archdiocese of San Francisco,276,Mixed,32,"Grove and Jones Street, Oakland, California, USA",Intersection / vicinity,Reported,
+St. Francis de Sales' School,Parochial High School,Grove and Jones St.,Oakland,Archdiocese of San Francisco,25,Girls,32,"Grove and Jones Street, Oakland, California, USA",Intersection / vicinity,Reported,
+St. Joseph's Institute,Elementary School,10th and Campbell Sts.,Oakland,Archdiocese of San Francisco,372,Mixed,32,"10th and Campbell Streets, Oakland, California, USA",Intersection / vicinity,Reported,
+St. Joseph's Institute,Parochial High School,10th and Campbell Sts.,Oakland,Archdiocese of San Francisco,15,Mixed,32,"10th and Campbell Streets, Oakland, California, USA",Intersection / vicinity,Reported,
+St. Mary's School,Elementary School,625 8th St.,Oakland,Archdiocese of San Francisco,207,Mixed,32,"625 8th Street, Oakland, California, USA",Street address,Reported,
+St. Mary's School,Parochial High School,625 8th St.,Oakland,Archdiocese of San Francisco,24,Girls,32,"625 8th Street, Oakland, California, USA",Street address,Reported,
+Our Lady of Lourdes' School,Elementary School,1500 E. 15th St.,Oakland,Archdiocese of San Francisco,449,Mixed,32,"1500 E. 15th Street, Oakland, California, USA",Street address,Reported,
+Our Lady of Lourdes' School,Parochial High School,1500 E. 15th St.,Oakland,Archdiocese of San Francisco,68,Girls,32,"1500 E. 15th Street, Oakland, California, USA",Street address,Reported,
+Sacred Heart School,Elementary School,41st and Grove Sts.,Oakland,Archdiocese of San Francisco,424,Mixed,32,"41st and Grove Streets, Oakland, California, USA",Intersection / vicinity,Reported,
+Sacred Heart School,Parochial High School,41st and Grove Sts.,Oakland,Archdiocese of San Francisco,21,Girls,32,"41st and Grove Streets, Oakland, California, USA",Intersection / vicinity,Reported,
+St. Joseph's School,Elementary School,,Alameda,Archdiocese of San Francisco,404,Mixed,32,"Alameda, California, USA",City only,Reported,Street address not reported
+Belmont School,Elementary School,,Belmont,Archdiocese of San Francisco,48,Boys,32,"Belmont, California, USA",City only,Reported,Street address not reported
+St. Joseph's School,Elementary School,,Berkeley,Archdiocese of San Francisco,390,Mixed,33,"Berkeley, California, USA",City only,Reported,Street address not reported
+St. Joseph's School,Parochial High School,,Berkeley,Archdiocese of San Francisco,78,Girls,33,"Berkeley, California, USA",City only,Reported,Street address not reported
+St. Catherine's Academy,Elementary School,,Benicia,Archdiocese of San Francisco,174,Mixed,33,"Benicia, California, USA",City only,Reported,Street address not reported
+St. Catherine's Academy,Parochial High School,,Benicia,Archdiocese of San Francisco,3,Girls,33,"Benicia, California, USA",City only,Reported,Street address not reported
+St. Michael's School,Elementary School,,Livermore,Archdiocese of San Francisco,142,Mixed,33,"Livermore, California, USA",City only,Reported,Street address not reported
+St. Joseph's School,Elementary School,,Menlo Park,Archdiocese of San Francisco,82,Mixed,33,"Menlo Park, California, USA",City only,Reported,Street address not reported
+St. John's School,Elementary School,515 3d St.,Napa,Archdiocese of San Francisco,167,Mixed,33,"515 3rd Street, Napa, California, USA",Street address,Reported,
+St. Vincent's School,Elementary School,,Petaluma,Archdiocese of San Francisco,249,Mixed,33,"Petaluma, California, USA",City only,Reported,Street address not reported
+St. Vincent's School,Parochial High School,,Petaluma,Archdiocese of San Francisco,44,Mixed,33,"Petaluma, California, USA",City only,Reported,Street address not reported
+Notre Dame Academy,Elementary School,15 Brewster St.,Redwood City,Archdiocese of San Francisco,122,Mixed,33,"15 Brewster Street, Redwood City, California, USA",Street address,Reported,
+St. Gertrude's Academy,Elementary School,,Rio Vista,Archdiocese of San Francisco,156,Mixed,33,"Rio Vista, California, USA",City only,Reported,Street address not reported
+St. Gertrude's Academy,Parochial High School,,Rio Vista,Archdiocese of San Francisco,32,Mixed,33,"Rio Vista, California, USA",City only,Reported,Street address not reported
+St. Joseph's Academy,Elementary School,,Rio Vista,Archdiocese of San Francisco,65,Boys,34,"Rio Vista, California, USA",City only,Reported,Street address not reported
+St. Francis Xavier's School,Elementary School,Palm and Virginia Sts.,San Jose,Archdiocese of San Francisco,234,Mixed,34,"Palm and Virginia Streets, San Jose, California, USA",Intersection / vicinity,Reported,
+St. Joseph's Boys' School,Elementary School,165 Locust St.,San Jose,Archdiocese of San Francisco,150,Boys,34,"165 Locust Street, San Jose, California, USA",Street address,Reported,Gender inferred from school name
+St. Joseph's Boys' School,Parochial High School,165 Locust St.,San Jose,Archdiocese of San Francisco,73,Boys,34,"165 Locust Street, San Jose, California, USA",Street address,Reported,Gender inferred from school name
+St. Joseph's School,Elementary School,Park Ave. and River St.,San Jose,Archdiocese of San Francisco,369,Mixed,34,"Park Avenue and River Street, San Jose, California, USA",Intersection / vicinity,Reported,
+St. Leo's School,Elementary School,San Fernando and Race Sts.,San Jose,Archdiocese of San Francisco,172,Mixed,34,"San Fernando and Race Streets, San Jose, California, USA",Intersection / vicinity,Reported,
+St. Mary's School,Elementary School,3d St. near Reed,San Jose,Archdiocese of San Francisco,178,Mixed,34,"3rd Street near Reed, San Jose, California, USA",Intersection / vicinity,Reported,
+St. Mary's Academy,Elementary School,,San Leandro,Archdiocese of San Francisco,301,Mixed,34,"San Leandro, California, USA",City only,Reported,Elementary type inferred from section and grades; Street address not reported
+St. Raphael's School,Elementary School,,San Rafael,Archdiocese of San Francisco,210,Mixed,34,"San Rafael, California, USA",City only,Reported,Street address not reported
+St. Claire's School,Elementary School,,Santa Clara,Archdiocese of San Francisco,135,Boys,34,"Santa Clara, California, USA",City only,Reported,Street address not reported
+Notre Dame Academy,Elementary School,,Santa Clara,Archdiocese of San Francisco,212,Girls,34,"Santa Clara, California, USA",City only,Reported,Street address not reported
+Ursuline College,Elementary School,,Santa Rosa,Archdiocese of San Francisco,112,Girls,35,"Santa Rosa, California, USA",City only,Reported,Street address not reported
+Ursuline College,Parochial High School,,Santa Rosa,Archdiocese of San Francisco,41,Girls,35,"Santa Rosa, California, USA",City only,Reported,Street address not reported
+Mt. Carmel Academy,Elementary School,,Sausalito,Archdiocese of San Francisco,123,Mixed,35,"Sausalito, California, USA",City only,Reported,Street address not reported
+St. Agnes' Academy,Elementary School,San Joaquin and Park Sts.,Stockton,Archdiocese of San Francisco,221,Girls,35,"San Joaquin and Park Streets, Stockton, California, USA",Intersection / vicinity,Reported,
+St. Agnes' Academy,Parochial High School,San Joaquin and Park Sts.,Stockton,Archdiocese of San Francisco,94,Mixed,35,"San Joaquin and Park Streets, Stockton, California, USA",Intersection / vicinity,Reported,
+St. Mary's School,Elementary School,,Stockton,Archdiocese of San Francisco,170,Boys,35,"Stockton, California, USA",City only,Reported,Street address not reported
+St. Vincent's School,Elementary School,,Vallejo,Archdiocese of San Francisco,630,Mixed,35,"Vallejo, California, USA",City only,Estimated,Enrollment estimated in source; High school mentioned but no separate enrollment reported; Street address not reported
+The Albertinum School,Institutional School,,Ukiah,Archdiocese of San Francisco,146,Boys,35,"Ukiah, California, USA",City only,Reported,Street address not reported
+St. Catherine's Home and Training School,Institutional School,901 Potrero St.,San Francisco,Archdiocese of San Francisco,70,Girls,35,"901 Potrero Street, San Francisco, California, USA",Street address,Reported,
+St. Francis' Technical School,Institutional School,Gough and Geary Sts.,San Francisco,Archdiocese of San Francisco,40,Girls,35,"Gough and Geary Streets, San Francisco, California, USA",Intersection / vicinity,Estimated,Enrollment estimated in source
+St. Joseph's Home for Deaf Mutes,Institutional School,4002 Telegraph Ave.,Oakland,Archdiocese of San Francisco,25,Mixed,35,"4002 Telegraph Avenue, Oakland, California, USA",Street address,Reported,
+St. Mary's Orphanage,Institutional School,,Mission San Jose,Archdiocese of San Francisco,122,Girls,36,"Mission San Jose, California, USA",City only,Reported,Street address not reported
+O'Connor Notre Dame Institute,Institutional School,2d and Reed Sts.,San Jose,Archdiocese of San Francisco,45,Girls,36,"2nd and Reed Streets, San Jose, California, USA",Intersection / vicinity,Reported,
+Roman Catholic Orphan Asylum,Institutional School,Bayview and Newhall Sts.,San Francisco,Archdiocese of San Francisco,395,Girls,36,"Bayview and Newhall Streets, San Francisco, California, USA",Intersection / vicinity,Reported,
+St. Vincent's Orphan Asylum,Institutional School,,"St. Vincent, Marin County",Archdiocese of San Francisco,326,Boys,36,"St. Vincent, Marin County, California, USA",City only,Reported,Street address not reported
+Immaculate Heart College,College,Franklin and Western Aves.,Hollywood,Diocese of Monterey and Los Angeles,75,Women,38,"Franklin and Western Avenues, Hollywood, California, USA",Intersection / vicinity,Reported,Related entries use Western vs Webster avenues; verify historical location
+Loyola College,College,1801 W. 16th St.,Los Angeles,Diocese of Monterey and Los Angeles,25,Men,38,"1801 W. 16th Street, Los Angeles, California, USA",Street address,Reported,
+Cathedral High School,High School,2nd and Los Angeles Sts.,Los Angeles,Diocese of Monterey and Los Angeles,164,Girls,38,"2nd and Los Angeles Streets, Los Angeles, California, USA",Intersection / vicinity,Reported,
+St. John's Academy,Junior High School,4060 West Washington St.,Los Angeles,Diocese of Monterey and Los Angeles,150,Boys,38,"4060 West Washington Street, Los Angeles, California, USA",Street address,Reported,Junior high and elementary listed; enrollment not separated
+Academy of the Immaculate Heart of Mary,High School,2900 W. Pico St.,Los Angeles,Diocese of Monterey and Los Angeles,12,Girls,38,"2900 W. Pico Street, Los Angeles, California, USA",Street address,Reported,
+Loyola College High School,High School,1801 W. 16th St.,Los Angeles,Diocese of Monterey and Los Angeles,300,Boys,38,"1801 W. 16th Street, Los Angeles, California, USA",Street address,Reported,
+St. Mary's Academy,High School,3300 Slauson Ave.,Los Angeles,Diocese of Monterey and Los Angeles,267,Girls,38,"3300 Slauson Avenue, Los Angeles, California, USA",Street address,Reported,
+Sacred Heart Academy,High School,308 S. Sichel St.,Los Angeles,Diocese of Monterey and Los Angeles,59,Girls,39,"308 S. Sichel Street, Los Angeles, California, USA",Street address,Reported,
+Sacred Heart Academy,Elementary School,308 S. Sichel St.,Los Angeles,Diocese of Monterey and Los Angeles,463,Mixed,39,"308 S. Sichel Street, Los Angeles, California, USA",Street address,Reported,Possible overlap with Sacred Heart School on page 41; retained pending verification
+St. Augustine Academy,High School,,Fresno,Diocese of Monterey and Los Angeles,57,Girls,39,"Fresno, California, USA",City only,Estimated,Enrollment estimated in source; Street address not reported
+Academy of the Holy Names,High School,200 N. Raymond Ave.,Pasadena,Diocese of Monterey and Los Angeles,19,Girls,39,"200 N. Raymond Avenue, Pasadena, California, USA",Street address,Reported,
+Academy of the Holy Names,Elementary School,200 N. Raymond Ave.,Pasadena,Diocese of Monterey and Los Angeles,290,Mixed,39,"200 N. Raymond Avenue, Pasadena, California, USA",Street address,Reported,
+Academy of the Holy Names,High School,Holt Ave. and Illinois St.,Pomona,Diocese of Monterey and Los Angeles,37,Girls,39,"Holt Avenue and Illinois Street, Pomona, California, USA",Intersection / vicinity,Reported,
+Academy of the Holy Names,Elementary School,Holt Ave. and Illinois St.,Pomona,Diocese of Monterey and Los Angeles,127,Mixed,39,"Holt Avenue and Illinois Street, Pomona, California, USA",Intersection / vicinity,Reported,
+Academy of the Holy Names,High School,3rd and Arizona Ave.,Santa Monica,Diocese of Monterey and Los Angeles,20,Girls,39,"3rd and Arizona Avenue, Santa Monica, California, USA",Intersection / vicinity,Reported,
+Academy of the Holy Names,Elementary School,3rd and Arizona Ave.,Santa Monica,Diocese of Monterey and Los Angeles,211,Mixed,39,"3rd and Arizona Avenue, Santa Monica, California, USA",Intersection / vicinity,Reported,
+Holy Cross School,High School,,Santa Cruz,Diocese of Monterey and Los Angeles,23,Girls,39,"Santa Cruz, California, USA",City only,Reported,Street address not reported
+Holy Cross School,Elementary School,,Santa Cruz,Diocese of Monterey and Los Angeles,195,Girls,39,"Santa Cruz, California, USA",City only,Reported,Street address not reported
+Immaculate Heart Academy,High School,Franklin and Webster Aves.,Hollywood,Diocese of Monterey and Los Angeles,115,Girls,39,"Franklin and Webster Avenues, Hollywood, California, USA",Intersection / vicinity,Reported,Related entries use Western vs Webster avenues; verify historical location
+Academy of the Immaculate Heart,High School,,San Luis Obispo,Diocese of Monterey and Los Angeles,,,39,"San Luis Obispo, California, USA",City only,Missing,Enrollment not reported; Street address not reported; Gender not reported
+Academy of the Immaculate Heart,Elementary School,,San Luis Obispo,Diocese of Monterey and Los Angeles,156,Mixed,39,"San Luis Obispo, California, USA",City only,Reported,Street address not reported
+St. Joseph's Academy,High School,,Anaheim,Diocese of Monterey and Los Angeles,19,Girls,39,"Anaheim, California, USA",City only,Reported,Street address not reported
+St. Joseph's Academy,Elementary School,,Anaheim,Diocese of Monterey and Los Angeles,180,Mixed,39,"Anaheim, California, USA",City only,Reported,Street address not reported
+Moreland Notre Dame Academy,High School,,Watsonville,Diocese of Monterey and Los Angeles,40,Girls,39,"Watsonville, California, USA",City only,Reported,Street address not reported
+Moreland Notre Dame Academy,Elementary School,,Watsonville,Diocese of Monterey and Los Angeles,272,Mixed,39,"Watsonville, California, USA",City only,Reported,Street address not reported
+Our Lady of Peace Academy,High School,,San Diego,Diocese of Monterey and Los Angeles,83,Girls,40,"San Diego, California, USA",City only,Reported,Street address not reported
+Our Lady of Peace Academy,Elementary School,,San Diego,Diocese of Monterey and Los Angeles,96,Mixed,40,"San Diego, California, USA",City only,Reported,Street address not reported
+Ramona Convent,High School,,West Alhambra,Diocese of Monterey and Los Angeles,165,Girls,40,"West Alhambra, California, USA",City only,Reported,Street address not reported
+St. Anthony's Seminary,Religious Seminary,,Santa Barbara,Diocese of Monterey and Los Angeles,66,Boys,40,"Santa Barbara, California, USA",City only,Reported,Street address not reported
+The Old Mission Santa Barbara,Religious Seminary,,Santa Barbara,Diocese of Monterey and Los Angeles,15,,40,"Santa Barbara, California, USA",City only,Reported,Street address not reported; Gender not reported
+Immaculate Heart College,Religious Novitiate,Franklin and Webster Aves.,Hollywood,Diocese of Monterey and Los Angeles,17,,40,"Franklin and Webster Avenues, Hollywood, California, USA",Intersection / vicinity,Reported,Related entries use Western vs Webster avenues; verify historical location; Gender not reported
+St. Mary's Academy,Religious Novitiate,3300 Slauson Ave.,Los Angeles,Diocese of Monterey and Los Angeles,50,,40,"3300 Slauson Avenue, Los Angeles, California, USA",Street address,Reported,Gender not reported
+Cathedral School,Elementary School,114 E. 2nd St.,Los Angeles,Diocese of Monterey and Los Angeles,212,Mixed,40,"114 E. 2nd Street, Los Angeles, California, USA",Street address,Estimated,Enrollment estimated in source
+Cathedral Chapel School,Elementary School,828 Green Ave.,Los Angeles,Diocese of Monterey and Los Angeles,221,Mixed,40,"828 Green Avenue, Los Angeles, California, USA",Street address,Reported,
+St. Agnes' School,Elementary School,1414 W. Adams St.,Los Angeles,Diocese of Monterey and Los Angeles,388,Mixed,40,"1414 W. Adams Street, Los Angeles, California, USA",Street address,Reported,
+St. Agnes' School,Parochial High School,1414 W. Adams St.,Los Angeles,Diocese of Monterey and Los Angeles,86,,40,"1414 W. Adams Street, Los Angeles, California, USA",Street address,Reported,Gender not reported
+Blessed Sacrament School,Elementary School,4954 Santa Monica Blvd.,Los Angeles,Diocese of Monterey and Los Angeles,93,Girls,40,"4954 Santa Monica Boulevard, Los Angeles, California, USA",Street address,Reported,
+St. Brendan's School,Elementary School,234 S. Manhattan St.,Los Angeles,Diocese of Monterey and Los Angeles,120,Mixed,41,"234 S. Manhattan Street, Los Angeles, California, USA",Street address,Reported,
+St. Cecilia's School,Elementary School,4210 Normandie St.,Los Angeles,Diocese of Monterey and Los Angeles,273,Mixed,41,"4210 Normandie Street, Los Angeles, California, USA",Street address,Reported,
+St. Francis Xavier's School,Elementary School,,Los Angeles,Diocese of Monterey and Los Angeles,125,Mixed,41,"Los Angeles, California, USA",City only,Reported,Street address not reported
+Holy Cross School,Elementary School,117 W. 47th Pl.,Los Angeles,Diocese of Monterey and Los Angeles,358,Mixed,41,"117 W. 47th Place, Los Angeles, California, USA",Street address,Reported,
+St. Joseph's School,Elementary School,218 E. 12th St.,Los Angeles,Diocese of Monterey and Los Angeles,503,Mixed,41,"218 E. 12th Street, Los Angeles, California, USA",Street address,Reported,
+St. Mary's School,Elementary School,406 S. Breed St.,Los Angeles,Diocese of Monterey and Los Angeles,280,Mixed,41,"406 S. Breed Street, Los Angeles, California, USA",Street address,Reported,
+St. Mary's School,Parochial High School,406 S. Breed St.,Los Angeles,Diocese of Monterey and Los Angeles,52,,41,"406 S. Breed Street, Los Angeles, California, USA",Street address,Reported,Gender not reported
+St. Michael's School,Elementary School,1046 W. Manchester Ave.,Los Angeles,Diocese of Monterey and Los Angeles,153,Mixed,41,"1046 W. Manchester Avenue, Los Angeles, California, USA",Street address,Reported,
+Our Lady of the Angels' (Plaza) School,Elementary School,535 N. Main St.,Los Angeles,Diocese of Monterey and Los Angeles,300,Mixed,41,"535 N. Main Street, Los Angeles, California, USA",Street address,Reported,Printed total 300; breakdown sums to 400
+Our Lady of Loretto School,Elementary School,301 N. Belmont St.,Los Angeles,Diocese of Monterey and Los Angeles,219,Mixed,41,"301 N. Belmont Street, Los Angeles, California, USA",Street address,Reported,
+Our Lady of Lourdes' School,Elementary School,4100 E. 3rd St.,Los Angeles,Diocese of Monterey and Los Angeles,280,Mixed,41,"4100 E. 3rd Street, Los Angeles, California, USA",Street address,Reported,
+St. Patrick's School,Elementary School,3413 Central Ave.,Los Angeles,Diocese of Monterey and Los Angeles,222,Mixed,41,"3413 Central Avenue, Los Angeles, California, USA",Street address,Reported,
+Sacred Heart School,Elementary School,Baldwin and Sichel Sts.,Los Angeles,Diocese of Monterey and Los Angeles,463,Mixed,41,"Baldwin and Sichel Streets, Los Angeles, California, USA",Intersection / vicinity,Reported,Possible overlap with Sacred Heart Academy elementary entry on page 39; retained pending verification
+St. Thomas' School,Elementary School,1317 S. Mariposa St.,Los Angeles,Diocese of Monterey and Los Angeles,221,Mixed,42,"1317 S. Mariposa Street, Los Angeles, California, USA",Street address,Reported,
+St. Vincent's School,Elementary School,1887 S. Grand Ave.,Los Angeles,Diocese of Monterey and Los Angeles,573,,42,"1887 S. Grand Avenue, Los Angeles, California, USA",Street address,Estimated,Enrollment estimated in source; Gender not reported
+St. Elizabeth's School,Elementary School,,Altadena,Diocese of Monterey and Los Angeles,56,Mixed,42,"Altadena, California, USA",City only,Reported,Street address not reported
+St. Francis' School,Elementary School,1600 Truxton Ave.,Bakersfield,Diocese of Monterey and Los Angeles,180,Mixed,42,"1600 Truxton Avenue, Bakersfield, California, USA",Street address,Reported,
+Sacred Heart School,Elementary School,,Brawley,Diocese of Monterey and Los Angeles,54,Mixed,42,"Brawley, California, USA",City only,Reported,Street address not reported
+St. Alphonsus' School,Elementary School,307 Kearney Ave.,Fresno,Diocese of Monterey and Los Angeles,148,Mixed,42,"307 Kearney Avenue, Fresno, California, USA",Street address,Reported,
+St. John's School,Elementary School,2820 Mariposa Ave.,Fresno,Diocese of Monterey and Los Angeles,300,Mixed,42,"2820 Mariposa Avenue, Fresno, California, USA",Street address,Reported,
+St. Mary's School,Elementary School,,Gilroy,Diocese of Monterey and Los Angeles,105,Mixed,42,"Gilroy, California, USA",City only,Reported,Street address not reported
+St. Bridget's School,Elementary School,,Hanford,Diocese of Monterey and Los Angeles,209,Mixed,42,"Hanford, California, USA",City only,Reported,Street address not reported
+Sacred Heart School,Elementary School,,Hollister,Diocese of Monterey and Los Angeles,209,Mixed,42,"Hollister, California, USA",City only,Reported,Street address not reported
+St. Anthony's School,Elementary School,528 Olive Ave.,Long Beach,Diocese of Monterey and Los Angeles,460,Mixed,43,"528 Olive Avenue, Long Beach, California, USA",Street address,Reported,
+Carmel School,Elementary School,,Monterey,Diocese of Monterey and Los Angeles,109,Mixed,43,"Monterey, California, USA",City only,Reported,Street address not reported
+St. Clement's Academy,Elementary School,,Ocean Park,Diocese of Monterey and Los Angeles,261,Mixed,43,"Ocean Park, California, USA",City only,Reported,Street address not reported
+St. Joseph's Institute,Elementary School,,Oxnard,Diocese of Monterey and Los Angeles,400,Mixed,43,"Oxnard, California, USA",City only,Reported,Street address not reported
+St. Joseph's Institute,Parochial High School,,Oxnard,Diocese of Monterey and Los Angeles,15,,43,"Oxnard, California, USA",City only,Reported,Street address not reported; Gender not reported
+Our Lady of Guadalupe School,Elementary School,,Oxnard,Diocese of Monterey and Los Angeles,128,,43,"Oxnard, California, USA",City only,Estimated,Enrollment estimated in source; Street address not reported; Gender not reported
+St. Francis' School,Elementary School,,Pajaro,Diocese of Monterey and Los Angeles,160,Boys,43,"Pajaro, California, USA",City only,Reported,Source gives Watsonville P.O.; locality heading Pajaro; Street address not reported
+Our Lady of Mercy School,Elementary School,,Redlands,Diocese of Monterey and Los Angeles,82,Mixed,43,"Redlands, California, USA",City only,Reported,Street address not reported
+Sacred Heart School,Elementary School,,Redlands,Diocese of Monterey and Los Angeles,95,Mixed,43,"Redlands, California, USA",City only,Reported,Street address not reported
+St. James' School,Elementary School,,Redondo Beach,Diocese of Monterey and Los Angeles,130,Mixed,43,"Redondo Beach, California, USA",City only,Reported,Street address not reported
+St. Francis' School,Elementary School,1268 Leine St.,Riverside,Diocese of Monterey and Los Angeles,120,Mixed,43,"1268 Leine Street, Riverside, California, USA",Street address,Reported,Leine St. as printed; verify historical spelling
+Sacred Heart School,Elementary School,,Salinas,Diocese of Monterey and Los Angeles,115,Mixed,44,"Salinas, California, USA",City only,Reported,Street address not reported
+St. Catherine's Academy,Elementary School,,San Bernardino,Diocese of Monterey and Los Angeles,222,Mixed,44,"San Bernardino, California, USA",City only,Reported,Street address not reported
+Our Lady of Guadalupe School,Elementary School,,San Bernardino,Diocese of Monterey and Los Angeles,133,Mixed,44,"San Bernardino, California, USA",City only,Reported,Street address not reported
+St. John's School,Elementary School,1700 University Ave.,San Diego,Diocese of Monterey and Los Angeles,78,Mixed,44,"1700 University Avenue, San Diego, California, USA",Street address,Reported,
+St. Joseph's School,Elementary School,346 E. Beech St.,San Diego,Diocese of Monterey and Los Angeles,200,,44,"346 E. Beech Street, San Diego, California, USA",Street address,Estimated,Enrollment estimated in source; Gender not reported
+Our Lady of Angels' School,Elementary School,656 24th St.,San Diego,Diocese of Monterey and Los Angeles,267,Mixed,44,"656 24th Street, San Diego, California, USA",Street address,Reported,
+Old Mission School,Elementary School,,San Gabriel,Diocese of Monterey and Los Angeles,283,Mixed,44,"San Gabriel, California, USA",City only,Estimated,Enrollment estimated in source; Street address not reported
+San Luis Rey School,Elementary School,,San Luis Rey,Diocese of Monterey and Los Angeles,101,Mixed,44,"San Luis Rey, California, USA",City only,Reported,Street address not reported
+San Luis Rey School,Parochial High School,,San Luis Rey,Diocese of Monterey and Los Angeles,11,Girls,44,"San Luis Rey, California, USA",City only,Reported,Street address not reported
+Immaculate Heart Academy,Elementary School,9th and Center Sts.,San Pedro,Diocese of Monterey and Los Angeles,329,Mixed,44,"9th and Center Streets, San Pedro, California, USA",Intersection / vicinity,Reported,
+St. Joseph's School,Elementary School,,Santa Ana,Diocese of Monterey and Los Angeles,121,Mixed,45,"Santa Ana, California, USA",City only,Reported,Street address not reported
+Our Lady of Sorrows School,Elementary School,,Santa Barbara,Diocese of Monterey and Los Angeles,532,,45,"Santa Barbara, California, USA",City only,Estimated,Enrollment estimated in source; High school mentioned but no separate enrollment reported; Street address not reported; Gender not reported
+Our Lady of Guadalupe School,Elementary School,,Santa Barbara,Diocese of Monterey and Los Angeles,9,Girls,45,"Santa Barbara, California, USA",City only,Reported,Street address not reported
+Holy Cross School,Elementary School,,Santa Cruz,Diocese of Monterey and Los Angeles,74,Boys,45,"Santa Cruz, California, USA",City only,Reported,Street address not reported
+St. Ann's School,Elementary School,,Santa Monica,Diocese of Monterey and Los Angeles,191,Mixed,45,"Santa Monica, California, USA",City only,Reported,Street address not reported
+St. Boniface Indian Industrial School,Institutional School,,Banning,Diocese of Monterey and Los Angeles,122,Mixed,45,"Banning, California, USA",City only,Reported,Street address not reported
+St. Catherine's Orphan Asylum,Institutional School,,Anaheim,Diocese of Monterey and Los Angeles,149,Boys,45,"Anaheim, California, USA",City only,Reported,Street address not reported
+Good Shepherd Convent,Institutional School,1312 Arlington St.,Los Angeles,Diocese of Monterey and Los Angeles,90,Girls,45,"1312 Arlington Street, Los Angeles, California, USA",Street address,Estimated,Enrollment estimated in source
+Los Angeles Orphan Asylum,Institutional School,917 Boyle Ave.,Los Angeles,Diocese of Monterey and Los Angeles,280,Girls,45,"917 Boyle Avenue, Los Angeles, California, USA",Street address,Reported,
+Regina Coeli Orphan Asylum,Institutional School,Sunset Blvd. and Hill St.,,Diocese of Monterey and Los Angeles,145,,45,,Unresolved,Estimated,Enrollment estimated in source; City not stated; do not geocode until verified; Gender not reported
+St. Vincent's Institute,Institutional School,,Santa Barbara,Diocese of Monterey and Los Angeles,110,Mixed,45,"Santa Barbara, California, USA",City only,Reported,Street address not reported
