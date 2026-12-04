@@ -99,12 +99,11 @@ I decided to keep the remaining 58 records in my dataset despite being unable to
 ## Gender and the Geography of Catholic Education
 
 <iframe
-  src="{{ site.baseurl }}/assets/Maps/gender_comparison_1921.html"
+  src="{{ site.baseurl }}/assets/Maps/gender_comparison_final.html"
   width="100%"
   height="650"
   title="Female and Male Catholic Education in California, 1921">
 </iframe>
-
 *Figure 2. Synchronized interactive maps comparing the geographic distribution of female and male Catholic educational institutions in California in 1921.*
 
 ## Spatial Analysis
