@@ -76,7 +76,7 @@ Next, we wanted to see the places on a map. The GeoNames file is a TXT file, so 
 
 The first map we got after uploading the data was sorted by `admin1`. Claude then told us to change it to `feature_class`, and we saw a big difference between the two. We were going to add a screenshot of each one, but we decided that a slider would look neater and make them easier to compare. Claude helped us add it by editing the map file we exported from Kepler.
 
-<iframe src="{{ "/assets/maps/keplervc.html" | relative_url }}?v=2" width="100%" height="700" style="border:0" title="Interactive kepler.gl map of Saint Vincent and the Grenadines, comparing places coloured by parish and by type of feature"></iframe>
+<iframe src="{{ "/assets/Maps/keplervc.html" | relative_url }}?v=2" width="100%" height="700" style="border:0" title="Interactive kepler.gl map of Saint Vincent and the Grenadines, comparing places coloured by parish and by type of feature"></iframe>
 *Figure 3. Our interactive kepler.gl map. Drag the line to compare. Left: coloured by parish (`admin1`). Right: coloured by type of feature (`feature_class`). Data from GeoNames.*
 
 The left side of the map is coloured by `admin1`, a column in the GeoNames file that stands for "first-level administrative division". This means the largest regions a country is divided into, like the emirates in the UAE. In Saint Vincent and the Grenadines, these regions are called parishes, and there are six: five on the main island and one for the Grenadines. The right side is coloured by `feature_class`, the column that says what type of place each one is, such as a settlement, a water feature or a hill.
@@ -110,7 +110,7 @@ We wanted to start simple, with only the two features in our question.
 Using this GeoNames file, make an interactive map of Saint Vincent and the Grenadines with 2 layers: settlements, and bays and coves. Use a free satellite base map and add a legend. Make it one self-contained HTML file.
 ```
 
-<iframe src="{{ "/assets/maps/map1-settlements-bays.html" | relative_url }}" width="100%" height="600" style="border:0" title="Map of settlements and bays in Saint Vincent and the Grenadines"></iframe>
+<iframe src="{{ "/assets/Maps/map1-settlements-bays.html" | relative_url }}" width="100%" height="600" style="border:0" title="Map of settlements and bays in Saint Vincent and the Grenadines"></iframe>
 *Figure 4. Our first map, with 165 settlements in orange and 180 bays and coves in blue.*
 
 
@@ -125,7 +125,7 @@ From this, it looks like most settlements are near the sea. How far each settlem
 ```
 Draw a line from each settlement to its nearest bay or cove, and show the distance when I click on it. Make the long lines stand out.
 ```
-<iframe src="{{ "/assets/maps/map2-threads-to-the-sea.html" | relative_url }}?v=2" width="100%" height="650" style="border:0" title="Map with a line from each settlement to its nearest bay or cove"></iframe>
+<iframe src="{{ "/assets/Maps/map2-threads-to-the-sea.html" | relative_url }}?v=2" width="100%" height="650" style="border:0" title="Map with a line from each settlement to its nearest bay or cove"></iframe>
 *Figure 5. Each line joins a settlement to its nearest bay or cove. Click on a line to see the distance, or use the button to find Georgetown.*
 
 The difference was clear straight away. In the Grenadines the lines are so short that we had to zoom in to see them. The typical (median) distance is 0.3 km, compared with 1.4 km on the main island. The longest line is on the main island. It starts at Hollow Acres, a village 509 metres up in the mountains and 7 km from the nearest bay.
@@ -146,7 +146,7 @@ To fix this, we needed more places that mark the coast, not only bays.
 Some villages on the coast look far from the sea because there are no bays listed near them. Use all the coastal places instead, like points, beaches, harbours and river mouths. Let me switch between the old and new version.
 ```
 
-<iframe src="{{ "/assets/maps/map3-threads-corrected.html" | relative_url }}" width="100%" height="700" style="border:0" title="Map of the distance from each settlement to the coast, with a switch between bays only and all coastal places"></iframe>
+<iframe src="{{ "/assets/Maps/map3-threads-corrected.html" | relative_url }}" width="100%" height="700" style="border:0" title="Map of the distance from each settlement to the coast, with a switch between bays only and all coastal places"></iframe>
 *Figure 6. The corrected map. Use the switch at the top to compare the two versions.*
 
 The map now uses 327 coastal places instead of 180. The biggest change is on the east coast, where Georgetown went from 5.2 km to about 360 metres. The results also changed:
@@ -171,7 +171,7 @@ Elevation was one of our first ideas, and Map 3 gave us a reason to come back to
 Now add elevation. Show each settlement by how far it is from the sea and how high up it is, next to the map. When I click on a village in one, show it in the other.
 ```
 
-<iframe src="{{ "/assets/maps/map4-sea-and-mountains.html" | relative_url }}" width="100%" height="650" style="border:0" title="Map and chart showing how far each settlement is from the coast and how high up it is"></iframe>
+<iframe src="{{ "/assets/Maps/map4-sea-and-mountains.html" | relative_url }}" width="100%" height="650" style="border:0" title="Map and chart showing how far each settlement is from the coast and how high up it is"></iframe>
 *Figure 7. Each settlement on the map and on a chart of distance and height. Click on one, or search for a village by name.*
 
 The chart shows how different the two places are. All the Grenadines dots are squeezed into the bottom left corner, so every settlement is close to the sea, and only one is higher than 100 metres. The main island dots are spread across the whole chart, and they go up as they move to the right. Settlements within 1 km of the coast are usually about 24 metres high, while the ones more than 3 km away are usually about 250 metres high. So on Saint Vincent, moving away from the sea usually means going up. Also, six settlements are missing from the chart because the file has no elevation for them.
@@ -198,11 +198,12 @@ Our prompt was clear, but it was asking for the wrong thing. A bay is only one p
 
 When we started this assignment, we asked how living by the sea differs between the main island and the Grenadines, and we did get an answer. In the Grenadines, every settlement is within 1 km of the coast and almost all of them are low, because the islands are so small that the sea is never far away. The main island is more mixed. Just over half of the settlements are that close to the coast, while others are several kilometres inland and high up in the mountains.
 
-Making the maps was not the hard part. With Claude, we could describe what we wanted and have a working map in a few minutes. The hard part was making sure that each map was showing what we actually wanted to show. Map 2 is the best example of this. It worked, it looked finished, and it seemed to prove our point, but it was measuring the distance to the nearest bay and not to the sea. At first glance, nothing about the map told us it was wrong. Gandhi says that when working with AI agents, "you need to spend most of your time validating the results" (section 2.5), and this is when we understood what he meant. Claude could build the map, and it even noticed that something looked strange, but deciding what we wanted to measure, and whether the result really answered our question, had to come from us.
+Making the maps was not the hard part. With Claude, we could describe what we wanted and have a working map in a few minutes. The hard part was making sure that each map was showing what we actually wanted to show. Map 2 is the best example of this. It worked, it looked finished, and it seemed to prove our point, but it was measuring the distance to the nearest bay and not to the sea. At first glance, nothing about the map told us it was wrong. Gandhi says that when working with AI agents, "you need to spend most of your time validating the results" (section 2.5), and this is when we understood what he meant. Claude could build the map, but deciding what we wanted to measure, and whether the result really answered our question, had to come from us.
+
 
 Even when the maps were correct, there was a limit to what they could tell us. Our dataset shows where settlements are, so we can say how close or far they are from the sea, but it does not tell us anything about the people who live in them. Two villages can be just as close to the water, and one might depend on fishing while the other is full of tourists. On our maps, they would look exactly the same. We do not know what people there do for work, how they use the sea, or if it is important to them at all. So we answered our question in terms of distance, but "living by the sea" means much more than that. Only 37 of the 165 settlements even have a population number, so a small village and a large town look the same too.
 
-We also learned to ask where the data itself comes from. In Assignment 1, I (Alyaa) mapped Greece and noticed that there were hotels all along the coast, but only eight schools and four forests in the whole country. I explained this by looking at who actually contributes to the data. Hotels and booking sites have a reason to keep their locations online and updated, but forests and schools don't have anyone doing that for them. GeoNames also relies partly on volunteers, who may not have the time to add everything that is missing.
+We also learned to ask where the data itself comes from. In Assignment 1, Alyaa mapped Greece and noticed that there were hotels all along the coast, but only eight schools and four forests in the whole country. I explained this by looking at who actually contributes to the data. Hotels and booking sites have a reason to keep their locations online and updated, but forests and schools don't have anyone doing that for them. GeoNames also relies partly on volunteers, who may not have the time to add everything that is missing.
 
 In Saint Vincent and the Grenadines, it was the update dates that stood out. 289 of the 306 places with no parish were last edited over just three days in October 2016, and most of them are in the Grenadines. Another 99 places seem to have been added together around June 2023, all on the main island, and more than half are settlements. We cannot know who did this or why, but it means that part of the difference between the islands may come from how they were recorded. This is what Kitchin and Lauriault mean when they write that "data do not pre-exist their generation; they do not arise from nowhere" (6). Behind every place on our maps, there is someone who thought it was worth adding and took the time to do it.
 
